@@ -3,12 +3,14 @@
   "Statement": [
     {
       "Effect": "Allow",
-      "Principal": { "Federated": "arn:aws:iam::ACCOUNT_ID:oidc-provider/token.actions.githubusercontent.com" },
+      "Principal": {
+        "Federated": "arn:aws:iam::902898825737:oidc-provider/token.actions.githubusercontent.com"
+      },
       "Action": "sts:AssumeRoleWithWebIdentity",
       "Condition": {
         "StringEquals": {
           "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
-          "token.actions.githubusercontent.com:sub": "repo:ima17ggg/DevOps-2-project:ref:refs/heads/main"
+          "token.actions.githubusercontent.com:sub": "repo:casandralizet198-png@237699077/DevOps-2-project@1499067894:ref:refs/heads/main"
         }
       }
     }

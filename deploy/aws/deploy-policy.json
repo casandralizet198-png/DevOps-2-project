@@ -5,8 +5,8 @@
       "Effect": "Allow",
       "Action": "ssm:SendCommand",
       "Resource": [
-        "arn:aws:ssm:us-east-2:ACCOUNT_ID:document/HackatecDeploy",
-        "arn:aws:ec2:us-east-2:ACCOUNT_ID:instance/INSTANCE_ID"
+        "arn:aws:ssm:us-east-1:902898825737:document/HackatecDeploy",
+        "arn:aws:ec2:us-east-1:902898825737:instance/i-07d124060d8eeefb3"
       ]
     },
     {
